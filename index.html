@@ -576,19 +576,15 @@ body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) {
 </div>
 
 <div class="content">
-  <!-- Itinerary View -->
   <div id="itinerary-view" class="view active"></div>
 
-  <!-- Budget View -->
   <div id="budget-view" class="view"></div>
 
-  <!-- Notes View -->
   <div id="notes-view" class="view"></div>
 </div>
 
 <button class="fab" onclick="openAddModal()">＋</button>
 
-<!-- Spot Modal -->
 <div class="modal-overlay" id="spot-modal">
   <div class="modal">
     <h2>📍 <span id="spot-modal-title">新增景點</span><button class="modal-close" onclick="closeModal('spot-modal')">✕</button></h2>
@@ -642,7 +638,6 @@ body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) {
   </div>
 </div>
 
-<!-- Day Modal -->
 <div class="modal-overlay" id="day-modal">
   <div class="modal">
     <h2>📆 新增旅行日<button class="modal-close" onclick="closeModal('day-modal')">✕</button></h2>
@@ -658,7 +653,6 @@ body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) {
   </div>
 </div>
 
-<!-- Expense Modal -->
 <div class="modal-overlay" id="expense-modal">
   <div class="modal">
     <h2>💰 <span id="expense-modal-title">記錄花費</span><button class="modal-close" onclick="closeModal('expense-modal')">✕</button></h2>
@@ -696,7 +690,6 @@ body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) {
   </div>
 </div>
 
-<!-- Note Modal -->
 <div class="modal-overlay" id="note-modal">
   <div class="modal">
     <h2>📝 <span id="note-modal-title">新增筆記</span><button class="modal-close" onclick="closeModal('note-modal')">✕</button></h2>
@@ -713,7 +706,6 @@ body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) {
   </div>
 </div>
 
-<!-- Theme Modal -->
 <div class="modal-overlay" id="theme-modal">
   <div class="modal">
     <h2>🎨 外觀設定<button class="modal-close" onclick="closeModal('theme-modal')">✕</button></h2>
@@ -745,7 +737,6 @@ body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) {
   </div>
 </div>
 
-<!-- Confirm -->
 <div class="confirm-overlay" id="confirm-dialog">
   <div class="confirm-box">
     <p id="confirm-text">確定要刪除嗎？</p>
@@ -799,8 +790,14 @@ async function syncToCloud() {
   isSyncing = true;
   setSyncStatus('⏳ 上傳中...');
   try {
-    const url = SCRIPT_URL + '?method=POST&data=' + encodeURIComponent(JSON.stringify(data));
-    const res = await fetch(url);
+    const res = await fetch(SCRIPT_URL, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'text/plain;charset=utf-8',
+      },
+      body: JSON.stringify(data)
+    });
+    
     const result = await res.json();
     if (result.success) {
       setSyncStatus('✅ 已同步 ' + new Date().toLocaleTimeString('zh-TW'));
