@@ -12,113 +12,46 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* ─── Theme: Default (原始暖色) ─── */
 :root, [data-theme="default"] {
-  --bg: #faf7f2;
-  --bg-pattern: none;
-  --card: #ffffff;
-  --card-alpha: rgba(255,255,255,0.95);
-  --accent: #c84b31;
-  --accent-light: #f9e4de;
-  --accent-gradient: linear-gradient(135deg, #c84b31 0%, #d4654e 100%);
-  --text: #2d2d2d;
-  --text-light: #888;
-  --border: #e8e2da;
-  --green: #4a7c59;
-  --green-light: #e8f0eb;
-  --blue: #3a6b8c;
-  --blue-light: #e0edf5;
-  --gold: #b8860b;
-  --gold-light: #fdf5e6;
-  --shadow: 0 2px 12px rgba(0,0,0,0.06);
-  --radius: 14px;
-  --header-text: white;
-  --fab-shadow: 0 4px 16px rgba(200,75,49,0.4);
-  --modal-bg: var(--card);
-  --input-bg: var(--bg);
+  --bg: #faf7f2; --bg-pattern: none; --card: #ffffff; --card-alpha: rgba(255,255,255,0.95);
+  --accent: #c84b31; --accent-light: #f9e4de; --accent-gradient: linear-gradient(135deg, #c84b31 0%, #d4654e 100%);
+  --text: #2d2d2d; --text-light: #888; --border: #e8e2da;
+  --green: #4a7c59; --green-light: #e8f0eb; --blue: #3a6b8c; --blue-light: #e0edf5;
+  --gold: #b8860b; --gold-light: #fdf5e6;
+  --shadow: 0 2px 12px rgba(0,0,0,0.06); --radius: 14px; --header-text: white;
+  --fab-shadow: 0 4px 16px rgba(200,75,49,0.4); --modal-bg: var(--card); --input-bg: var(--bg);
 }
-
-/* ─── Theme: Midnight (深色質感) ─── */
 [data-theme="midnight"] {
-  --bg: #0f0f14;
-  --bg-pattern: radial-gradient(ellipse at 20% 50%, rgba(60,40,80,0.25) 0%, transparent 60%), radial-gradient(ellipse at 80% 20%, rgba(30,50,80,0.2) 0%, transparent 50%);
-  --card: #1a1a24;
-  --card-alpha: rgba(26,26,36,0.92);
-  --accent: #a78bfa;
-  --accent-light: rgba(167,139,250,0.12);
-  --accent-gradient: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);
-  --text: #e8e6f0;
-  --text-light: #8886a0;
-  --border: #2a2a3a;
-  --green: #6ee7b7;
-  --green-light: rgba(110,231,183,0.1);
-  --blue: #7dd3fc;
-  --blue-light: rgba(125,211,252,0.1);
-  --gold: #fbbf24;
-  --gold-light: rgba(251,191,36,0.1);
-  --shadow: 0 2px 16px rgba(0,0,0,0.3);
-  --radius: 16px;
-  --header-text: white;
-  --fab-shadow: 0 4px 20px rgba(124,58,237,0.5);
-  --modal-bg: #1e1e2e;
-  --input-bg: #16161f;
+  --bg: #0f0f14; --bg-pattern: radial-gradient(ellipse at 20% 50%, rgba(60,40,80,0.25) 0%, transparent 60%), radial-gradient(ellipse at 80% 20%, rgba(30,50,80,0.2) 0%, transparent 50%);
+  --card: #1a1a24; --card-alpha: rgba(26,26,36,0.92);
+  --accent: #a78bfa; --accent-light: rgba(167,139,250,0.12); --accent-gradient: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);
+  --text: #e8e6f0; --text-light: #8886a0; --border: #2a2a3a;
+  --green: #6ee7b7; --green-light: rgba(110,231,183,0.1); --blue: #7dd3fc; --blue-light: rgba(125,211,252,0.1);
+  --gold: #fbbf24; --gold-light: rgba(251,191,36,0.1);
+  --shadow: 0 2px 16px rgba(0,0,0,0.3); --radius: 16px; --header-text: white;
+  --fab-shadow: 0 4px 20px rgba(124,58,237,0.5); --modal-bg: #1e1e2e; --input-bg: #16161f;
 }
-
-/* ─── Theme: Kawaii (可愛粉嫩) ─── */
 [data-theme="kawaii"] {
-  --bg: #fff5f9;
-  --bg-pattern: radial-gradient(circle at 15% 85%, rgba(255,182,193,0.2) 0%, transparent 40%), radial-gradient(circle at 85% 15%, rgba(186,230,253,0.25) 0%, transparent 40%), radial-gradient(circle at 50% 50%, rgba(253,230,138,0.1) 0%, transparent 60%);
-  --card: #ffffff;
-  --card-alpha: rgba(255,255,255,0.9);
-  --accent: #f472b6;
-  --accent-light: #fce7f3;
-  --accent-gradient: linear-gradient(135deg, #f472b6 0%, #fb923c 50%, #fbbf24 100%);
-  --text: #4a3548;
-  --text-light: #b09aae;
-  --border: #f5e6f0;
-  --green: #86efac;
-  --green-light: #f0fdf4;
-  --blue: #93c5fd;
-  --blue-light: #eff6ff;
-  --gold: #fbbf24;
-  --gold-light: #fefce8;
-  --shadow: 0 2px 12px rgba(244,114,182,0.1);
-  --radius: 18px;
-  --header-text: white;
-  --fab-shadow: 0 4px 16px rgba(244,114,182,0.4);
-  --modal-bg: #fff8fc;
-  --input-bg: #fdf2f8;
+  --bg: #fff5f9; --bg-pattern: radial-gradient(circle at 15% 85%, rgba(255,182,193,0.2) 0%, transparent 40%), radial-gradient(circle at 85% 15%, rgba(186,230,253,0.25) 0%, transparent 40%), radial-gradient(circle at 50% 50%, rgba(253,230,138,0.1) 0%, transparent 60%);
+  --card: #ffffff; --card-alpha: rgba(255,255,255,0.9);
+  --accent: #f472b6; --accent-light: #fce7f3; --accent-gradient: linear-gradient(135deg, #f472b6 0%, #fb923c 50%, #fbbf24 100%);
+  --text: #4a3548; --text-light: #b09aae; --border: #f5e6f0;
+  --green: #86efac; --green-light: #f0fdf4; --blue: #93c5fd; --blue-light: #eff6ff;
+  --gold: #fbbf24; --gold-light: #fefce8;
+  --shadow: 0 2px 12px rgba(244,114,182,0.1); --radius: 18px; --header-text: white;
+  --fab-shadow: 0 4px 16px rgba(244,114,182,0.4); --modal-bg: #fff8fc; --input-bg: #fdf2f8;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-
 body {
   font-family: 'Noto Sans TC', 'Zen Maru Gothic', sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  min-height: 100dvh;
-  padding-bottom: 80px;
-  overflow-x: hidden;
+  background: var(--bg); color: var(--text);
+  min-height: 100dvh; padding-bottom: 80px; overflow-x: hidden;
   transition: background 0.4s, color 0.4s;
 }
-body::before {
-  content: '';
-  position: fixed; inset: 0;
-  background: var(--bg-pattern);
-  pointer-events: none;
-  z-index: 0;
-}
-body.has-bg-image::before {
-  background: var(--bg-image);
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  opacity: 0.15;
-}
-body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) {
-  position: relative;
-  z-index: 1;
-}
+body::before { content: ''; position: fixed; inset: 0; background: var(--bg-pattern); pointer-events: none; z-index: 0; }
+body.has-bg-image::before { background: var(--bg-image); background-size: cover; background-position: center; background-attachment: fixed; opacity: 0.15; }
+body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) { position: relative; z-index: 1; }
 .modal-overlay, .confirm-overlay, .toast { z-index: 200; }
 
 @media all and (display-mode: standalone) {
@@ -126,433 +59,132 @@ body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) {
   body { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
 }
 
-/* Header */
-.header {
-  position: sticky; top: 0; z-index: 100;
-  background: var(--accent-gradient);
-  color: var(--header-text);
-  padding: 16px 20px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
-  transition: background 0.4s;
-}
-.header h1 {
-  font-size: 20px; font-weight: 700;
-  letter-spacing: 1px;
-  display: flex; align-items: center; gap: 8px;
-}
-.header-actions {
-  display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap;
-}
-.header-btn {
-  background: rgba(255,255,255,0.2);
-  border: 1px solid rgba(255,255,255,0.3);
-  color: white;
-  padding: 6px 14px;
-  border-radius: 20px;
-  font-size: 13px;
-  cursor: pointer;
-  backdrop-filter: blur(4px);
-  transition: all 0.2s;
-  font-family: inherit;
-}
+.header { position: sticky; top: 0; z-index: 100; background: var(--accent-gradient); color: var(--header-text); padding: 16px 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.15); transition: background 0.4s; }
+.header h1 { font-size: 20px; font-weight: 700; letter-spacing: 1px; display: flex; align-items: center; gap: 8px; }
+.header-actions { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.header-btn { background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); color: white; padding: 6px 14px; border-radius: 20px; font-size: 13px; cursor: pointer; backdrop-filter: blur(4px); transition: all 0.2s; font-family: inherit; }
 .header-btn:active { background: rgba(255,255,255,0.35); transform: scale(0.96); }
 
-/* Tabs */
-.tabs {
-  display: flex;
-  background: var(--card-alpha);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--border);
-  position: sticky; top: 72px; z-index: 99;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-  transition: background 0.4s;
-}
-.tab {
-  flex: 1;
-  padding: 12px 8px;
-  text-align: center;
-  font-size: 13px;
-  font-weight: 500;
-  color: var(--text-light);
-  border: none;
-  background: none;
-  cursor: pointer;
-  position: relative;
-  transition: color 0.25s;
-  font-family: inherit;
-}
+.tabs { display: flex; background: var(--card-alpha); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); position: sticky; top: 72px; z-index: 99; box-shadow: 0 2px 8px rgba(0,0,0,0.04); transition: background 0.4s; }
+.tab { flex: 1; padding: 12px 8px; text-align: center; font-size: 13px; font-weight: 500; color: var(--text-light); border: none; background: none; cursor: pointer; position: relative; transition: color 0.25s; font-family: inherit; }
 .tab.active { color: var(--accent); font-weight: 700; }
-.tab.active::after {
-  content: '';
-  position: absolute;
-  bottom: 0; left: 20%; right: 20%;
-  height: 3px;
-  background: var(--accent);
-  border-radius: 3px 3px 0 0;
-}
+.tab.active::after { content: ''; position: absolute; bottom: 0; left: 20%; right: 20%; height: 3px; background: var(--accent); border-radius: 3px 3px 0 0; }
 
-/* Content */
 .content { padding: 16px; max-width: 600px; margin: 0 auto; }
 .view { display: none; }
 .view.active { display: block; }
 
-/* Day Card */
-.day-card {
-  background: var(--card-alpha);
-  backdrop-filter: blur(8px);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
-  margin-bottom: 16px;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  transition: all 0.3s;
-}
-.day-header {
-  padding: 14px 16px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  cursor: pointer;
-  background: var(--accent-light);
-  border-bottom: 1px solid var(--border);
-  transition: background 0.3s;
-}
+.day-card { background: var(--card-alpha); backdrop-filter: blur(8px); border-radius: var(--radius); box-shadow: var(--shadow); margin-bottom: 16px; overflow: hidden; border: 1px solid var(--border); transition: all 0.3s; }
+.day-header { padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; background: var(--accent-light); border-bottom: 1px solid var(--border); transition: background 0.3s; }
 .day-title { font-weight: 700; font-size: 16px; color: var(--accent); }
 .day-date { font-size: 12px; color: var(--text-light); margin-top: 2px; }
 .day-toggle { font-size: 18px; color: var(--text-light); transition: transform 0.3s; }
 .day-header.collapsed .day-toggle { transform: rotate(-90deg); }
-
 .day-body { padding: 12px 16px; }
 .day-body.collapsed { display: none; }
 
-/* Spot */
-.spot {
-  padding: 12px;
-  border-radius: 10px;
-  background: var(--bg);
-  margin-bottom: 10px;
-  position: relative;
-  border: 1px solid transparent;
-  transition: all 0.2s;
-}
+/* Day map image */
+.day-map-wrap { margin-bottom: 12px; border-radius: 10px; overflow: hidden; position: relative; }
+.day-map-wrap img { width: 100%; display: block; border-radius: 10px; cursor: pointer; }
+.day-map-add { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 10px; border: 2px dashed var(--border); border-radius: 10px; color: var(--text-light); font-size: 12px; cursor: pointer; margin-bottom: 12px; transition: all 0.2s; }
+.day-map-add:active { border-color: var(--accent); color: var(--accent); }
+.day-map-actions { position: absolute; top: 6px; right: 6px; display: flex; gap: 4px; }
+.day-map-btn { width: 28px; height: 28px; border-radius: 50%; background: rgba(0,0,0,0.5); color: white; border: none; font-size: 14px; cursor: pointer; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(4px); }
+
+.spot { padding: 12px; border-radius: 10px; background: var(--bg); margin-bottom: 10px; position: relative; border: 1px solid transparent; transition: all 0.2s; }
 .spot:active { border-color: var(--accent); }
-.spot-time {
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--accent);
-  margin-bottom: 4px;
-  display: flex; align-items: center; gap: 4px;
-}
+.spot-time { font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 4px; display: flex; align-items: center; gap: 4px; }
 .spot-name { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
-.spot-info {
-  display: flex; flex-wrap: wrap; gap: 6px;
-  margin-top: 6px;
-}
-.spot-tag {
-  font-size: 11px;
-  padding: 3px 10px;
-  border-radius: 12px;
-  display: inline-flex; align-items: center; gap: 3px;
-}
+.spot-info { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.spot-tag { font-size: 11px; padding: 3px 10px; border-radius: 12px; display: inline-flex; align-items: center; gap: 3px; }
 .tag-transport { background: var(--blue-light); color: var(--blue); }
 .tag-cost { background: var(--gold-light); color: var(--gold); }
-.tag-map { background: var(--green-light); color: var(--green); cursor: pointer; }
-.spot-note {
-  font-size: 12px;
-  color: var(--text-light);
-  margin-top: 6px;
-  line-height: 1.5;
-  border-left: 2px solid var(--border);
-  padding-left: 8px;
-}
-.spot-actions {
-  display: flex; gap: 6px; margin-top: 8px; justify-content: flex-end;
-}
-.spot-btn {
-  width: 30px; height: 30px;
-  border-radius: 50%;
-  border: 1px solid var(--border);
-  background: var(--card);
-  font-size: 14px;
-  cursor: pointer;
-  display: flex; align-items: center; justify-content: center;
-  transition: all 0.15s;
-  color: var(--text);
-}
+.tag-map { background: var(--green-light); color: var(--green); cursor: pointer; text-decoration: none; }
+.spot-note { font-size: 12px; color: var(--text-light); margin-top: 6px; line-height: 1.5; border-left: 2px solid var(--border); padding-left: 8px; white-space: pre-wrap; }
+
+/* Spot image */
+.spot-image-wrap { margin-top: 8px; border-radius: 8px; overflow: hidden; }
+.spot-image-wrap img { width: 100%; display: block; border-radius: 8px; cursor: pointer; }
+
+.spot-actions { display: flex; gap: 6px; margin-top: 8px; justify-content: flex-end; }
+.spot-btn { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--border); background: var(--card); font-size: 14px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.15s; color: var(--text); }
 .spot-btn:active { background: var(--accent-light); }
 .spot-btn.delete:active { background: #fde; }
 
-/* Budget View */
-.budget-summary {
-  background: var(--card-alpha);
-  backdrop-filter: blur(8px);
-  border-radius: var(--radius);
-  padding: 20px;
-  box-shadow: var(--shadow);
-  margin-bottom: 16px;
-  border: 1px solid var(--border);
-  text-align: center;
-}
+.budget-summary { background: var(--card-alpha); backdrop-filter: blur(8px); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); margin-bottom: 16px; border: 1px solid var(--border); text-align: center; }
 .budget-total { font-size: 32px; font-weight: 700; color: var(--accent); }
 .budget-label { font-size: 13px; color: var(--text-light); margin-top: 2px; }
-.budget-bar-wrap {
-  background: var(--bg);
-  border-radius: 8px;
-  height: 10px;
-  margin-top: 12px;
-  overflow: hidden;
-}
-.budget-bar {
-  height: 100%;
-  background: linear-gradient(90deg, var(--green), var(--accent));
-  border-radius: 8px;
-  transition: width 0.5s ease;
-}
-.budget-row {
-  display: flex;
-  justify-content: space-between;
-  font-size: 13px;
-  margin-top: 8px;
-  color: var(--text-light);
-}
+.budget-row { display: flex; justify-content: space-between; font-size: 13px; margin-top: 8px; color: var(--text-light); }
 
-.expense-item {
-  background: var(--card-alpha);
-  backdrop-filter: blur(8px);
-  border-radius: 10px;
-  padding: 14px 16px;
-  margin-bottom: 8px;
-  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
-  border: 1px solid var(--border);
-  display: flex; justify-content: space-between; align-items: center;
-}
+.expense-item { background: var(--card-alpha); backdrop-filter: blur(8px); border-radius: 10px; padding: 14px 16px; margin-bottom: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.04); border: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
 .expense-name { font-size: 14px; font-weight: 500; }
 .expense-cat { font-size: 11px; color: var(--text-light); margin-top: 2px; }
 .expense-amount { font-size: 15px; font-weight: 700; color: var(--accent); }
 .expense-actions { display: flex; gap: 4px; margin-left: 10px; }
 
-/* Add Button (FAB) */
-.fab {
-  position: fixed;
-  bottom: 24px; right: 24px;
-  width: 56px; height: 56px;
-  border-radius: 50%;
-  background: var(--accent-gradient);
-  color: white;
-  border: none;
-  font-size: 28px;
-  box-shadow: var(--fab-shadow);
-  cursor: pointer;
-  z-index: 90;
-  transition: all 0.2s;
-  display: flex; align-items: center; justify-content: center;
-}
+.fab { position: fixed; bottom: 24px; right: 24px; width: 56px; height: 56px; border-radius: 50%; background: var(--accent-gradient); color: white; border: none; font-size: 28px; box-shadow: var(--fab-shadow); cursor: pointer; z-index: 90; transition: all 0.2s; display: flex; align-items: center; justify-content: center; }
 .fab:active { transform: scale(0.9); }
 
-/* Modal */
-.modal-overlay {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,0,0.45);
-  z-index: 200;
-  backdrop-filter: blur(3px);
-  animation: fadeIn 0.2s;
-}
+.modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.45); z-index: 200; backdrop-filter: blur(3px); animation: fadeIn 0.2s; }
 .modal-overlay.active { display: flex; align-items: flex-end; justify-content: center; }
-.modal {
-  background: var(--modal-bg);
-  border-radius: 20px 20px 0 0;
-  width: 100%;
-  max-width: 600px;
-  max-height: 85dvh;
-  overflow-y: auto;
-  padding: 24px 20px 32px;
-  animation: slideUp 0.3s ease;
-}
+.modal { background: var(--modal-bg); border-radius: 20px 20px 0 0; width: 100%; max-width: 600px; max-height: 85dvh; overflow-y: auto; padding: 24px 20px 32px; animation: slideUp 0.3s ease; }
 @keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 
-.modal h2 {
-  font-size: 18px;
-  margin-bottom: 20px;
-  display: flex; align-items: center; gap: 8px;
-}
-.modal-close {
-  margin-left: auto;
-  background: none; border: none;
-  font-size: 22px; cursor: pointer; color: var(--text-light);
-}
+.modal h2 { font-size: 18px; margin-bottom: 20px; display: flex; align-items: center; gap: 8px; }
+.modal-close { margin-left: auto; background: none; border: none; font-size: 22px; cursor: pointer; color: var(--text-light); }
 
 .field { margin-bottom: 16px; }
-.field label {
-  display: block;
-  font-size: 13px;
-  font-weight: 600;
-  margin-bottom: 6px;
-  color: var(--text);
-}
-.field input, .field select, .field textarea {
-  width: 100%;
-  padding: 10px 14px;
-  border: 1.5px solid var(--border);
-  border-radius: 10px;
-  font-size: 15px;
-  font-family: inherit;
-  background: var(--input-bg);
-  color: var(--text);
-  transition: border-color 0.2s;
-  -webkit-appearance: none;
-}
-.field input:focus, .field select:focus, .field textarea:focus {
-  outline: none;
-  border-color: var(--accent);
-}
+.field label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: var(--text); }
+.field input, .field select, .field textarea { width: 100%; padding: 10px 14px; border: 1.5px solid var(--border); border-radius: 10px; font-size: 15px; font-family: inherit; background: var(--input-bg); color: var(--text); transition: border-color 0.2s; -webkit-appearance: none; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); }
 .field textarea { resize: vertical; min-height: 60px; }
 .field-row { display: flex; gap: 10px; }
 .field-row .field { flex: 1; }
+.field-hint { font-size: 11px; color: var(--text-light); margin-top: 4px; }
 
-.submit-btn {
-  width: 100%;
-  padding: 14px;
-  background: var(--accent-gradient);
-  color: white;
-  border: none;
-  border-radius: 12px;
-  font-size: 16px;
-  font-weight: 700;
-  cursor: pointer;
-  margin-top: 8px;
-  font-family: inherit;
-  transition: all 0.15s;
-}
+.submit-btn { width: 100%; padding: 14px; background: var(--accent-gradient); color: white; border: none; border-radius: 12px; font-size: 16px; font-weight: 700; cursor: pointer; margin-top: 8px; font-family: inherit; transition: all 0.15s; }
 .submit-btn:active { transform: scale(0.98); opacity: 0.9; }
 
-/* Notes View */
-.note-card {
-  background: var(--card-alpha);
-  backdrop-filter: blur(8px);
-  border-radius: var(--radius);
-  padding: 16px;
-  margin-bottom: 12px;
-  box-shadow: var(--shadow);
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--accent);
-}
+.note-card { background: var(--card-alpha); backdrop-filter: blur(8px); border-radius: var(--radius); padding: 16px; margin-bottom: 12px; box-shadow: var(--shadow); border: 1px solid var(--border); border-left: 4px solid var(--accent); }
 .note-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
 .note-text { font-size: 13px; color: var(--text-light); line-height: 1.6; white-space: pre-wrap; }
 .note-meta { font-size: 11px; color: var(--text-light); margin-top: 8px; }
 
-/* Empty State */
-.empty {
-  text-align: center;
-  padding: 48px 20px;
-  color: var(--text-light);
-}
+.empty { text-align: center; padding: 48px 20px; color: var(--text-light); }
 .empty-icon { font-size: 48px; margin-bottom: 12px; }
 .empty-text { font-size: 14px; line-height: 1.6; }
 
-/* Toast */
-.toast {
-  position: fixed;
-  bottom: 90px; left: 50%;
-  transform: translateX(-50%) translateY(20px);
-  background: var(--text);
-  color: var(--bg);
-  padding: 10px 20px;
-  border-radius: 20px;
-  font-size: 13px;
-  z-index: 300;
-  opacity: 0;
-  transition: all 0.3s;
-  pointer-events: none;
-}
+.toast { position: fixed; bottom: 90px; left: 50%; transform: translateX(-50%) translateY(20px); background: var(--text); color: var(--bg); padding: 10px 20px; border-radius: 20px; font-size: 13px; z-index: 300; opacity: 0; transition: all 0.3s; pointer-events: none; }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-/* Confirm dialog */
-.confirm-overlay {
-  display: none;
-  position: fixed; inset: 0;
-  background: rgba(0,0,0,0.45);
-  z-index: 250;
-  align-items: center; justify-content: center;
-}
+.confirm-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.45); z-index: 250; align-items: center; justify-content: center; }
 .confirm-overlay.active { display: flex; }
-.confirm-box {
-  background: var(--modal-bg);
-  border-radius: var(--radius);
-  padding: 24px;
-  width: 280px;
-  text-align: center;
-  box-shadow: 0 8px 32px rgba(0,0,0,0.15);
-}
+.confirm-box { background: var(--modal-bg); border-radius: var(--radius); padding: 24px; width: 280px; text-align: center; box-shadow: 0 8px 32px rgba(0,0,0,0.15); }
 .confirm-box p { font-size: 15px; margin-bottom: 20px; line-height: 1.5; }
 .confirm-btns { display: flex; gap: 10px; }
-.confirm-btns button {
-  flex: 1; padding: 10px; border-radius: 10px;
-  font-size: 14px; font-weight: 600; cursor: pointer;
-  border: none; font-family: inherit;
-}
+.confirm-btns button { flex: 1; padding: 10px; border-radius: 10px; font-size: 14px; font-weight: 600; cursor: pointer; border: none; font-family: inherit; }
 .btn-cancel { background: var(--bg); color: var(--text); }
 .btn-danger { background: var(--accent); color: white; }
 
-/* ─── Theme Picker Modal ─── */
-.theme-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 12px;
-  margin-bottom: 20px;
-}
-.theme-option {
-  border-radius: 14px;
-  padding: 16px 10px;
-  text-align: center;
-  cursor: pointer;
-  border: 2.5px solid var(--border);
-  transition: all 0.2s;
-  font-family: inherit;
-  background: none;
-}
-.theme-option.active {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 2px var(--accent-light);
-}
+.theme-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+.theme-option { border-radius: 14px; padding: 16px 10px; text-align: center; cursor: pointer; border: 2.5px solid var(--border); transition: all 0.2s; font-family: inherit; background: none; }
+.theme-option.active { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-light); }
 .theme-option:active { transform: scale(0.95); }
-.theme-swatch {
-  width: 40px; height: 40px;
-  border-radius: 50%;
-  margin: 0 auto 8px;
-  border: 2px solid rgba(0,0,0,0.1);
-}
+.theme-swatch { width: 40px; height: 40px; border-radius: 50%; margin: 0 auto 8px; border: 2px solid rgba(0,0,0,0.1); }
 .theme-name { font-size: 13px; font-weight: 600; }
-
 .bg-section { margin-top: 16px; }
 .bg-section label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 8px; }
 .bg-url-row { display: flex; gap: 8px; }
 .bg-url-row input { flex: 1; }
-.bg-url-row button {
-  padding: 10px 16px;
-  border-radius: 10px;
-  border: none;
-  background: var(--accent);
-  color: white;
-  font-size: 13px;
-  cursor: pointer;
-  font-family: inherit;
-  white-space: nowrap;
-}
-.bg-reset-btn {
-  margin-top: 8px;
-  background: none;
-  border: 1px solid var(--border);
-  color: var(--text-light);
-  padding: 8px 16px;
-  border-radius: 10px;
-  font-size: 12px;
-  cursor: pointer;
-  font-family: inherit;
-  width: 100%;
-}
+.bg-url-row button { padding: 10px 16px; border-radius: 10px; border: none; background: var(--accent); color: white; font-size: 13px; cursor: pointer; font-family: inherit; white-space: nowrap; }
+.bg-reset-btn { margin-top: 8px; background: none; border: 1px solid var(--border); color: var(--text-light); padding: 8px 16px; border-radius: 10px; font-size: 12px; cursor: pointer; font-family: inherit; width: 100%; }
+
+/* Image lightbox */
+.lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.9); z-index: 300; align-items: center; justify-content: center; cursor: pointer; }
+.lightbox.active { display: flex; }
+.lightbox img { max-width: 95vw; max-height: 90vh; object-fit: contain; border-radius: 8px; }
+.lightbox-close { position: absolute; top: 16px; right: 16px; background: rgba(255,255,255,0.2); border: none; color: white; width: 40px; height: 40px; border-radius: 50%; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center; }
 </style>
 </head>
 <body>
@@ -577,43 +209,26 @@ body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) {
 
 <div class="content">
   <div id="itinerary-view" class="view active"></div>
-
   <div id="budget-view" class="view"></div>
-
   <div id="notes-view" class="view"></div>
 </div>
 
 <button class="fab" onclick="openAddModal()">＋</button>
 
+<!-- Spot Modal -->
 <div class="modal-overlay" id="spot-modal">
   <div class="modal">
     <h2>📍 <span id="spot-modal-title">新增景點</span><button class="modal-close" onclick="closeModal('spot-modal')">✕</button></h2>
     <input type="hidden" id="spot-edit-id">
-    <div class="field">
-      <label>選擇日期</label>
-      <select id="spot-day"></select>
-    </div>
+    <div class="field"><label>選擇日期</label><select id="spot-day"></select></div>
     <div class="field-row">
-      <div class="field">
-        <label>開始時間</label>
-        <input type="time" id="spot-time">
-      </div>
-      <div class="field">
-        <label>結束時間</label>
-        <input type="time" id="spot-time-end">
-      </div>
+      <div class="field"><label>開始時間</label><input type="time" id="spot-time"></div>
+      <div class="field"><label>結束時間</label><input type="time" id="spot-time-end"></div>
     </div>
-    <div class="field">
-      <label>景點名稱</label>
-      <input type="text" id="spot-name" placeholder="例：淺草寺">
-    </div>
-    <div class="field">
-      <label>地址 / Google Maps 連結</label>
-      <input type="text" id="spot-address" placeholder="貼上地址或連結">
-    </div>
+    <div class="field"><label>景點名稱</label><input type="text" id="spot-name" placeholder="例：美麗海水族館"></div>
+    <div class="field"><label>地址 / Google Maps 連結</label><input type="text" id="spot-address" placeholder="貼上地址或連結"></div>
     <div class="field-row">
-      <div class="field">
-        <label>交通方式</label>
+      <div class="field"><label>交通方式</label>
         <select id="spot-transport">
           <option value="">不填</option>
           <option value="🚶 步行">🚶 步行</option>
@@ -625,49 +240,51 @@ body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) {
           <option value="🚢 渡輪">🚢 渡輪</option>
         </select>
       </div>
-      <div class="field">
-        <label>預估花費 (¥)</label>
-        <input type="number" id="spot-cost" placeholder="0">
-      </div>
+      <div class="field"><label>預估花費 (¥)</label><input type="number" id="spot-cost" placeholder="0"></div>
     </div>
     <div class="field">
-      <label>備註</label>
-      <textarea id="spot-note" placeholder="想記錄的事..."></textarea>
+      <label>圖片網址（選填）</label>
+      <input type="text" id="spot-image" placeholder="貼上圖片網址或 Google 雲端分享連結">
+      <div class="field-hint">支援一般圖片網址、Google 雲端分享連結、Google 相簿連結</div>
     </div>
+    <div class="field"><label>備註</label><textarea id="spot-note" placeholder="想記錄的事..."></textarea></div>
     <button class="submit-btn" onclick="saveSpot()">儲存景點</button>
   </div>
 </div>
 
+<!-- Day Modal -->
 <div class="modal-overlay" id="day-modal">
   <div class="modal">
     <h2>📆 新增旅行日<button class="modal-close" onclick="closeModal('day-modal')">✕</button></h2>
-    <div class="field">
-      <label>日期</label>
-      <input type="date" id="day-date">
-    </div>
-    <div class="field">
-      <label>標題（選填）</label>
-      <input type="text" id="day-label" placeholder="例：東京市區探索">
-    </div>
+    <div class="field"><label>日期</label><input type="date" id="day-date"></div>
+    <div class="field"><label>標題（選填）</label><input type="text" id="day-label" placeholder="例：北部水族館"></div>
     <button class="submit-btn" onclick="saveDay()">新增</button>
   </div>
 </div>
 
+<!-- Day Map Modal -->
+<div class="modal-overlay" id="daymap-modal">
+  <div class="modal">
+    <h2>🗺️ 設定當日地圖<button class="modal-close" onclick="closeModal('daymap-modal')">✕</button></h2>
+    <input type="hidden" id="daymap-day-id">
+    <div class="field">
+      <label>地圖圖片網址</label>
+      <input type="text" id="daymap-url" placeholder="貼上 Google Maps 截圖的圖片網址">
+      <div class="field-hint">可以用 Google Maps 截圖上傳到 Google 雲端，再貼分享連結</div>
+    </div>
+    <button class="submit-btn" onclick="saveDayMap()">儲存</button>
+  </div>
+</div>
+
+<!-- Expense Modal -->
 <div class="modal-overlay" id="expense-modal">
   <div class="modal">
     <h2>💰 <span id="expense-modal-title">記錄花費</span><button class="modal-close" onclick="closeModal('expense-modal')">✕</button></h2>
     <input type="hidden" id="expense-edit-id">
-    <div class="field">
-      <label>項目名稱</label>
-      <input type="text" id="expense-name" placeholder="例：午餐拉麵">
-    </div>
+    <div class="field"><label>項目名稱</label><input type="text" id="expense-name" placeholder="例：午餐拉麵"></div>
     <div class="field-row">
-      <div class="field">
-        <label>金額 (¥)</label>
-        <input type="number" id="expense-amount" placeholder="0">
-      </div>
-      <div class="field">
-        <label>分類</label>
+      <div class="field"><label>金額 (¥)</label><input type="number" id="expense-amount" placeholder="0"></div>
+      <div class="field"><label>分類</label>
         <select id="expense-cat">
           <option value="🍜 餐飲">🍜 餐飲</option>
           <option value="🚃 交通">🚃 交通</option>
@@ -678,65 +295,42 @@ body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) {
         </select>
       </div>
     </div>
-    <div class="field">
-      <label>日期</label>
-      <input type="date" id="expense-date">
-    </div>
-    <div class="field">
-      <label>備註（選填）</label>
-      <input type="text" id="expense-note" placeholder="">
-    </div>
+    <div class="field"><label>日期</label><input type="date" id="expense-date"></div>
+    <div class="field"><label>備註（選填）</label><input type="text" id="expense-note" placeholder=""></div>
     <button class="submit-btn" onclick="saveExpense()">儲存</button>
   </div>
 </div>
 
+<!-- Note Modal -->
 <div class="modal-overlay" id="note-modal">
   <div class="modal">
     <h2>📝 <span id="note-modal-title">新增筆記</span><button class="modal-close" onclick="closeModal('note-modal')">✕</button></h2>
     <input type="hidden" id="note-edit-id">
-    <div class="field">
-      <label>標題</label>
-      <input type="text" id="note-title" placeholder="例：必買清單">
-    </div>
-    <div class="field">
-      <label>內容</label>
-      <textarea id="note-text" placeholder="寫下你想記的..." style="min-height:120px"></textarea>
-    </div>
+    <div class="field"><label>標題</label><input type="text" id="note-title" placeholder="例：必買清單"></div>
+    <div class="field"><label>內容</label><textarea id="note-text" placeholder="寫下你想記的..." style="min-height:120px"></textarea></div>
     <button class="submit-btn" onclick="saveNote()">儲存</button>
   </div>
 </div>
 
+<!-- Theme Modal -->
 <div class="modal-overlay" id="theme-modal">
   <div class="modal">
     <h2>🎨 外觀設定<button class="modal-close" onclick="closeModal('theme-modal')">✕</button></h2>
-
     <div style="font-size:13px;font-weight:600;margin-bottom:10px">選擇主題</div>
     <div class="theme-grid">
-      <button class="theme-option" data-theme="default" onclick="setTheme('default')">
-        <div class="theme-swatch" style="background:linear-gradient(135deg,#c84b31,#d4654e)"></div>
-        <div class="theme-name">經典暖色</div>
-      </button>
-      <button class="theme-option" data-theme="midnight" onclick="setTheme('midnight')">
-        <div class="theme-swatch" style="background:linear-gradient(135deg,#7c3aed,#a78bfa)"></div>
-        <div class="theme-name">午夜質感</div>
-      </button>
-      <button class="theme-option" data-theme="kawaii" onclick="setTheme('kawaii')">
-        <div class="theme-swatch" style="background:linear-gradient(135deg,#f472b6,#fbbf24)"></div>
-        <div class="theme-name">可愛粉嫩</div>
-      </button>
+      <button class="theme-option" data-theme="default" onclick="setTheme('default')"><div class="theme-swatch" style="background:linear-gradient(135deg,#c84b31,#d4654e)"></div><div class="theme-name">經典暖色</div></button>
+      <button class="theme-option" data-theme="midnight" onclick="setTheme('midnight')"><div class="theme-swatch" style="background:linear-gradient(135deg,#7c3aed,#a78bfa)"></div><div class="theme-name">午夜質感</div></button>
+      <button class="theme-option" data-theme="kawaii" onclick="setTheme('kawaii')"><div class="theme-swatch" style="background:linear-gradient(135deg,#f472b6,#fbbf24)"></div><div class="theme-name">可愛粉嫩</div></button>
     </div>
-
     <div class="bg-section">
       <label>自訂背景圖（貼上圖片網址）</label>
-      <div class="bg-url-row">
-        <input type="text" id="bg-url-input" placeholder="https://...jpg">
-        <button onclick="setBgImage()">套用</button>
-      </div>
+      <div class="bg-url-row"><input type="text" id="bg-url-input" placeholder="https://...jpg"><button onclick="setBgImage()">套用</button></div>
       <button class="bg-reset-btn" onclick="removeBgImage()">清除背景圖</button>
     </div>
   </div>
 </div>
 
+<!-- Confirm -->
 <div class="confirm-overlay" id="confirm-dialog">
   <div class="confirm-box">
     <p id="confirm-text">確定要刪除嗎？</p>
@@ -747,81 +341,82 @@ body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) {
   </div>
 </div>
 
+<!-- Lightbox for image zoom -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
 <div class="toast" id="toast"></div>
 
 <script>
-// ═══════════════════════════════════════════════
-// ★★★ 在這裡貼上你的 Google Apps Script 網址 ★★★
-// ═══════════════════════════════════════════════
 const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwimak20T2mY6SfrzxeFpsA6LaZW0akxR_AqajSa4jVd0zaFnsOsI7l7Yh_24QR33q2MQ/exec';
-// 例如: const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx.../exec';
-// ═══════════════════════════════════════════════
 
-// ─── Data ──────────────────────────────────────
 let data = { days: [], expenses: [], notes: [], budget: 0 };
 const LS_KEY = 'japan_trip_data';
 let isSyncing = false;
 
-function load() {
-  try {
-    const s = localStorage.getItem(LS_KEY);
-    if (s) data = JSON.parse(s);
-  } catch(e) {}
-}
+function load() { try { const s = localStorage.getItem(LS_KEY); if (s) data = JSON.parse(s); } catch(e) {} }
 function save() {
   localStorage.setItem(LS_KEY, JSON.stringify(data));
-  // Auto-sync to cloud after saving
-  if (SCRIPT_URL) {
-    clearTimeout(save._timer);
-    save._timer = setTimeout(() => syncToCloud(), 2000);
-  }
+  if (SCRIPT_URL) { clearTimeout(save._t); save._t = setTimeout(() => syncToCloud(), 3000); }
 }
 function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
 
-// ─── Cloud Sync ────────────────────────────────
+// ─── Google Drive image URL converter ──────────
+function convertImageUrl(url) {
+  if (!url) return '';
+  // Google Drive share link: https://drive.google.com/file/d/FILE_ID/view...
+  const driveMatch = url.match(/drive\.google\.com\/file\/d\/([^\/]+)/);
+  if (driveMatch) return 'https://drive.google.com/thumbnail?id=' + driveMatch[1] + '&sz=w800';
+  // Google Drive open link: https://drive.google.com/open?id=FILE_ID
+  const openMatch = url.match(/drive\.google\.com\/open\?id=([^&]+)/);
+  if (openMatch) return 'https://drive.google.com/thumbnail?id=' + openMatch[1] + '&sz=w800';
+  // Google Photos share link (lh3.googleusercontent.com)
+  if (url.includes('lh3.googleusercontent.com')) return url.split('=')[0] + '=w800';
+  return url;
+}
+
+// ─── Lightbox ──────────────────────────────────
+function openLightbox(url) {
+  document.getElementById('lightbox-img').src = url;
+  document.getElementById('lightbox').classList.add('active');
+}
+function closeLightbox() { document.getElementById('lightbox').classList.remove('active'); }
+
+// ─── Cloud Sync (FIXED: use POST for both) ────
 function setSyncStatus(msg) {
   const el = document.getElementById('sync-status');
-  el.textContent = msg;
-  el.style.display = msg ? 'block' : 'none';
+  el.textContent = msg; el.style.display = msg ? 'block' : 'none';
 }
 
 async function syncToCloud() {
   if (!SCRIPT_URL || isSyncing) return;
-  isSyncing = true;
-  setSyncStatus('⏳ 上傳中...');
+  isSyncing = true; setSyncStatus('⏳ 上傳中...');
   try {
     const res = await fetch(SCRIPT_URL, {
       method: 'POST',
-      headers: {
-        'Content-Type': 'text/plain;charset=utf-8',
-      },
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       body: JSON.stringify(data)
     });
-    
     const result = await res.json();
-    if (result.success) {
-      setSyncStatus('✅ 已同步 ' + new Date().toLocaleTimeString('zh-TW'));
-    } else {
-      setSyncStatus('❌ 同步失敗');
-    }
-  } catch(err) {
-    setSyncStatus('❌ 無法連線');
-  }
+    setSyncStatus(result.success ? '✅ 已同步 ' + new Date().toLocaleTimeString('zh-TW') : '❌ 同步失敗');
+  } catch(err) { setSyncStatus('❌ 無法連線'); }
   isSyncing = false;
 }
 
 async function syncFromCloud() {
-  if (!SCRIPT_URL) {
-    toast('請先設定 Google Apps Script 網址');
-    return;
-  }
+  if (!SCRIPT_URL) { toast('請先設定 Google Apps Script 網址'); return; }
   if (isSyncing) return;
-  isSyncing = true;
-  setSyncStatus('⏳ 下載中...');
+  isSyncing = true; setSyncStatus('⏳ 下載中...');
   document.getElementById('sync-btn').textContent = '⏳ 同步中...';
   try {
-    const url = SCRIPT_URL + '?method=GET';
-    const res = await fetch(url);
+    // Use POST with action field instead of GET to avoid URL length issues
+    const res = await fetch(SCRIPT_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ action: 'read' })
+    });
     const result = await res.json();
     if (result.success && result.data && result.data.days) {
       data = result.data;
@@ -830,7 +425,6 @@ async function syncFromCloud() {
       setSyncStatus('✅ 已同步 ' + new Date().toLocaleTimeString('zh-TW'));
       toast('已從雲端同步 ✓');
     } else if (result.success) {
-      // Cloud is empty, push local data up
       await syncToCloud();
       toast('已上傳本機資料到雲端 ✓');
     } else {
@@ -838,61 +432,54 @@ async function syncFromCloud() {
       toast('同步失敗');
     }
   } catch(err) {
-    setSyncStatus('❌ 無法連線');
-    toast('無法連線到雲端');
+    // Fallback: try GET method
+    try {
+      const res = await fetch(SCRIPT_URL + '?method=GET');
+      const result = await res.json();
+      if (result.success && result.data && result.data.days) {
+        data = result.data;
+        localStorage.setItem(LS_KEY, JSON.stringify(data));
+        render();
+        setSyncStatus('✅ 已同步 ' + new Date().toLocaleTimeString('zh-TW'));
+        toast('已從雲端同步 ✓');
+      } else { setSyncStatus('❌ 同步失敗'); toast('同步失敗'); }
+    } catch(e2) { setSyncStatus('❌ 無法連線'); toast('無法連線到雲端'); }
   }
   document.getElementById('sync-btn').textContent = '☁️ 同步';
   isSyncing = false;
 }
 
-// ─── Toast ─────────────────────────────────────
-function toast(msg) {
-  const t = document.getElementById('toast');
-  t.textContent = msg;
-  t.classList.add('show');
-  setTimeout(() => t.classList.remove('show'), 2000);
-}
+// ─── Toast / Tabs / Modals / Confirm ───────────
+function toast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2000); }
 
-// ─── Tabs ──────────────────────────────────────
 let currentTab = 'itinerary';
 function switchTab(tab) {
   currentTab = tab;
-  document.querySelectorAll('.tab').forEach((t, i) => {
-    t.classList.toggle('active', ['itinerary','budget','notes'][i] === tab);
-  });
+  document.querySelectorAll('.tab').forEach((t, i) => t.classList.toggle('active', ['itinerary','budget','notes'][i] === tab));
   document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
   document.getElementById(tab + '-view').classList.add('active');
   render();
 }
 
-// ─── Modals ────────────────────────────────────
 function openModal(id) { document.getElementById(id).classList.add('active'); }
 function closeModal(id) { document.getElementById(id).classList.remove('active'); }
 
 function openAddModal() {
   if (currentTab === 'itinerary') {
-    if (data.days.length === 0) {
-      openModal('day-modal');
-    } else {
+    if (data.days.length === 0) { openModal('day-modal'); }
+    else {
       document.getElementById('spot-modal-title').textContent = '新增景點';
       document.getElementById('spot-edit-id').value = '';
       populateDaySelect();
-      document.getElementById('spot-time').value = '';
-      document.getElementById('spot-time-end').value = '';
-      document.getElementById('spot-name').value = '';
-      document.getElementById('spot-address').value = '';
+      ['spot-time','spot-time-end','spot-name','spot-address','spot-cost','spot-note','spot-image'].forEach(id => document.getElementById(id).value = '');
       document.getElementById('spot-transport').value = '';
-      document.getElementById('spot-cost').value = '';
-      document.getElementById('spot-note').value = '';
       openModal('spot-modal');
     }
   } else if (currentTab === 'budget') {
     document.getElementById('expense-modal-title').textContent = '記錄花費';
     document.getElementById('expense-edit-id').value = '';
-    document.getElementById('expense-name').value = '';
-    document.getElementById('expense-amount').value = '';
+    ['expense-name','expense-amount','expense-note'].forEach(id => document.getElementById(id).value = '');
     document.getElementById('expense-date').value = new Date().toISOString().slice(0, 10);
-    document.getElementById('expense-note').value = '';
     openModal('expense-modal');
   } else if (currentTab === 'notes') {
     document.getElementById('note-modal-title').textContent = '新增筆記';
@@ -903,21 +490,10 @@ function openAddModal() {
   }
 }
 
-// ─── Confirm ───────────────────────────────────
 let confirmCb = null;
-function showConfirm(text, cb) {
-  document.getElementById('confirm-text').textContent = text;
-  confirmCb = cb;
-  document.getElementById('confirm-dialog').classList.add('active');
-}
-function closeConfirm() {
-  document.getElementById('confirm-dialog').classList.remove('active');
-  confirmCb = null;
-}
-document.getElementById('confirm-yes').onclick = () => {
-  if (confirmCb) confirmCb();
-  closeConfirm();
-};
+function showConfirm(text, cb) { document.getElementById('confirm-text').textContent = text; confirmCb = cb; document.getElementById('confirm-dialog').classList.add('active'); }
+function closeConfirm() { document.getElementById('confirm-dialog').classList.remove('active'); confirmCb = null; }
+document.getElementById('confirm-yes').onclick = () => { if (confirmCb) confirmCb(); closeConfirm(); };
 
 // ─── Day ───────────────────────────────────────
 function saveDay() {
@@ -925,33 +501,33 @@ function saveDay() {
   const label = document.getElementById('day-label').value.trim();
   if (!date) { toast('請選擇日期'); return; }
   if (data.days.find(d => d.date === date)) { toast('這天已經存在了'); return; }
-  data.days.push({ id: uid(), date, label, spots: [], collapsed: false });
+  data.days.push({ id: uid(), date, label, spots: [], collapsed: false, mapImage: '' });
   data.days.sort((a, b) => a.date.localeCompare(b.date));
-  save();
-  closeModal('day-modal');
-  render();
-  toast('已新增旅行日 ✓');
+  save(); closeModal('day-modal'); render(); toast('已新增旅行日 ✓');
 }
-
-function deleteDay(dayId) {
-  showConfirm('確定要刪除這一天嗎？\n所有景點也會一起刪除', () => {
-    data.days = data.days.filter(d => d.id !== dayId);
-    save(); render();
-    toast('已刪除');
-  });
-}
-
-function toggleDay(dayId) {
-  const day = data.days.find(d => d.id === dayId);
-  if (day) { day.collapsed = !day.collapsed; save(); render(); }
-}
-
+function deleteDay(dayId) { showConfirm('確定要刪除這一天嗎？\n所有景點也會一起刪除', () => { data.days = data.days.filter(d => d.id !== dayId); save(); render(); toast('已刪除'); }); }
+function toggleDay(dayId) { const day = data.days.find(d => d.id === dayId); if (day) { day.collapsed = !day.collapsed; save(); render(); } }
 function populateDaySelect() {
   const sel = document.getElementById('spot-day');
-  sel.innerHTML = data.days.map(d => {
-    const label = d.label ? ` — ${d.label}` : '';
-    return `<option value="${d.id}">${formatDate(d.date)}${label}</option>`;
-  }).join('');
+  sel.innerHTML = data.days.map(d => `<option value="${d.id}">${formatDate(d.date)}${d.label ? ' — ' + d.label : ''}</option>`).join('');
+}
+
+// ─── Day Map ───────────────────────────────────
+function openDayMapModal(dayId) {
+  document.getElementById('daymap-day-id').value = dayId;
+  const day = data.days.find(d => d.id === dayId);
+  document.getElementById('daymap-url').value = day?.mapImage || '';
+  openModal('daymap-modal');
+}
+function saveDayMap() {
+  const dayId = document.getElementById('daymap-day-id').value;
+  const url = document.getElementById('daymap-url').value.trim();
+  const day = data.days.find(d => d.id === dayId);
+  if (day) { day.mapImage = url; save(); render(); closeModal('daymap-modal'); toast('已儲存地圖 ✓'); }
+}
+function removeDayMap(dayId) {
+  const day = data.days.find(d => d.id === dayId);
+  if (day) { day.mapImage = ''; save(); render(); toast('已移除地圖'); }
 }
 
 // ─── Spot ──────────────────────────────────────
@@ -966,42 +542,28 @@ function saveSpot() {
     address: document.getElementById('spot-address').value.trim(),
     transport: document.getElementById('spot-transport').value,
     cost: parseInt(document.getElementById('spot-cost').value) || 0,
-    note: document.getElementById('spot-note').value.trim()
+    note: document.getElementById('spot-note').value.trim(),
+    image: document.getElementById('spot-image').value.trim()
   };
   if (!spot.name) { toast('請輸入景點名稱'); return; }
-
   if (editId) {
     for (const day of data.days) {
       const idx = day.spots.findIndex(s => s.id === editId);
       if (idx !== -1) {
-        if (day.id === dayId) {
-          day.spots[idx] = spot;
-        } else {
-          day.spots.splice(idx, 1);
-          const targetDay = data.days.find(d => d.id === dayId);
-          if (targetDay) targetDay.spots.push(spot);
-        }
+        if (day.id === dayId) { day.spots[idx] = spot; }
+        else { day.spots.splice(idx, 1); const td = data.days.find(d => d.id === dayId); if (td) td.spots.push(spot); }
         break;
       }
     }
-  } else {
-    const day = data.days.find(d => d.id === dayId);
-    if (day) day.spots.push(spot);
-  }
-
+  } else { const day = data.days.find(d => d.id === dayId); if (day) day.spots.push(spot); }
   data.days.forEach(d => d.spots.sort((a, b) => (a.time || '99:99').localeCompare(b.time || '99:99')));
-
-  save();
-  closeModal('spot-modal');
-  render();
-  toast(editId ? '已更新 ✓' : '已新增景點 ✓');
+  save(); closeModal('spot-modal'); render(); toast(editId ? '已更新 ✓' : '已新增景點 ✓');
 }
 
 function editSpot(dayId, spotId) {
   const day = data.days.find(d => d.id === dayId);
   const spot = day?.spots.find(s => s.id === spotId);
   if (!spot) return;
-
   document.getElementById('spot-modal-title').textContent = '編輯景點';
   document.getElementById('spot-edit-id').value = spotId;
   populateDaySelect();
@@ -1013,374 +575,172 @@ function editSpot(dayId, spotId) {
   document.getElementById('spot-transport').value = spot.transport || '';
   document.getElementById('spot-cost').value = spot.cost || '';
   document.getElementById('spot-note').value = spot.note || '';
+  document.getElementById('spot-image').value = spot.image || '';
   openModal('spot-modal');
 }
 
-function deleteSpot(dayId, spotId) {
-  showConfirm('確定要刪除這個景點嗎？', () => {
-    const day = data.days.find(d => d.id === dayId);
-    if (day) day.spots = day.spots.filter(s => s.id !== spotId);
-    save(); render();
-    toast('已刪除');
-  });
-}
-
-function moveSpot(dayId, spotId, dir) {
-  const day = data.days.find(d => d.id === dayId);
-  if (!day) return;
-  const idx = day.spots.findIndex(s => s.id === spotId);
-  const newIdx = idx + dir;
-  if (newIdx < 0 || newIdx >= day.spots.length) return;
-  [day.spots[idx], day.spots[newIdx]] = [day.spots[newIdx], day.spots[idx]];
-  save(); render();
+function deleteSpot(dayId, spotId) { showConfirm('確定要刪除這個景點嗎？', () => { const day = data.days.find(d => d.id === dayId); if (day) day.spots = day.spots.filter(s => s.id !== spotId); save(); render(); toast('已刪除'); }); }
+function moveSpot(dayId, spotId, dir) { const day = data.days.find(d => d.id === dayId); if (!day) return; const idx = day.spots.findIndex(s => s.id === spotId); const ni = idx + dir; if (ni < 0 || ni >= day.spots.length) return; [day.spots[idx], day.spots[ni]] = [day.spots[ni], day.spots[idx]]; save(); render(); }
+function openDaySpot(dayId) {
+  document.getElementById('spot-modal-title').textContent = '新增景點';
+  document.getElementById('spot-edit-id').value = '';
+  populateDaySelect();
+  document.getElementById('spot-day').value = dayId;
+  ['spot-time','spot-time-end','spot-name','spot-address','spot-cost','spot-note','spot-image'].forEach(id => document.getElementById(id).value = '');
+  document.getElementById('spot-transport').value = '';
+  openModal('spot-modal');
 }
 
 // ─── Expense ───────────────────────────────────
 function saveExpense() {
   const editId = document.getElementById('expense-edit-id').value;
-  const expense = {
-    id: editId || uid(),
-    name: document.getElementById('expense-name').value.trim(),
-    amount: parseInt(document.getElementById('expense-amount').value) || 0,
-    cat: document.getElementById('expense-cat').value,
-    date: document.getElementById('expense-date').value,
-    note: document.getElementById('expense-note').value.trim()
-  };
+  const expense = { id: editId || uid(), name: document.getElementById('expense-name').value.trim(), amount: parseInt(document.getElementById('expense-amount').value) || 0, cat: document.getElementById('expense-cat').value, date: document.getElementById('expense-date').value, note: document.getElementById('expense-note').value.trim() };
   if (!expense.name) { toast('請輸入項目名稱'); return; }
   if (!expense.amount) { toast('請輸入金額'); return; }
-
-  if (editId) {
-    const idx = data.expenses.findIndex(e => e.id === editId);
-    if (idx !== -1) data.expenses[idx] = expense;
-  } else {
-    data.expenses.push(expense);
-  }
+  if (editId) { const idx = data.expenses.findIndex(e => e.id === editId); if (idx !== -1) data.expenses[idx] = expense; }
+  else data.expenses.push(expense);
   data.expenses.sort((a, b) => (a.date || '').localeCompare(b.date || ''));
-  save();
-  closeModal('expense-modal');
-  render();
-  toast(editId ? '已更新 ✓' : '已記錄花費 ✓');
+  save(); closeModal('expense-modal'); render(); toast(editId ? '已更新 ✓' : '已記錄花費 ✓');
 }
-
-function editExpense(id) {
-  const e = data.expenses.find(x => x.id === id);
-  if (!e) return;
-  document.getElementById('expense-modal-title').textContent = '編輯花費';
-  document.getElementById('expense-edit-id').value = id;
-  document.getElementById('expense-name').value = e.name;
-  document.getElementById('expense-amount').value = e.amount;
-  document.getElementById('expense-cat').value = e.cat;
-  document.getElementById('expense-date').value = e.date || '';
-  document.getElementById('expense-note').value = e.note || '';
-  openModal('expense-modal');
-}
-
-function deleteExpense(id) {
-  showConfirm('確定要刪除這筆花費嗎？', () => {
-    data.expenses = data.expenses.filter(e => e.id !== id);
-    save(); render();
-    toast('已刪除');
-  });
-}
+function editExpense(id) { const e = data.expenses.find(x => x.id === id); if (!e) return; document.getElementById('expense-modal-title').textContent = '編輯花費'; document.getElementById('expense-edit-id').value = id; document.getElementById('expense-name').value = e.name; document.getElementById('expense-amount').value = e.amount; document.getElementById('expense-cat').value = e.cat; document.getElementById('expense-date').value = e.date || ''; document.getElementById('expense-note').value = e.note || ''; openModal('expense-modal'); }
+function deleteExpense(id) { showConfirm('確定要刪除這筆花費嗎？', () => { data.expenses = data.expenses.filter(e => e.id !== id); save(); render(); toast('已刪除'); }); }
 
 // ─── Note ──────────────────────────────────────
 function saveNote() {
   const editId = document.getElementById('note-edit-id').value;
-  const note = {
-    id: editId || uid(),
-    title: document.getElementById('note-title').value.trim(),
-    text: document.getElementById('note-text').value.trim(),
-    time: editId ? (data.notes.find(n => n.id === editId)?.time || Date.now()) : Date.now()
-  };
+  const note = { id: editId || uid(), title: document.getElementById('note-title').value.trim(), text: document.getElementById('note-text').value.trim(), time: editId ? (data.notes.find(n => n.id === editId)?.time || Date.now()) : Date.now() };
   if (!note.title && !note.text) { toast('請輸入內容'); return; }
-
-  if (editId) {
-    const idx = data.notes.findIndex(n => n.id === editId);
-    if (idx !== -1) data.notes[idx] = note;
-  } else {
-    data.notes.unshift(note);
-  }
-  save();
-  closeModal('note-modal');
-  render();
-  toast(editId ? '已更新 ✓' : '已新增筆記 ✓');
+  if (editId) { const idx = data.notes.findIndex(n => n.id === editId); if (idx !== -1) data.notes[idx] = note; }
+  else data.notes.unshift(note);
+  save(); closeModal('note-modal'); render(); toast(editId ? '已更新 ✓' : '已新增筆記 ✓');
 }
-
-function editNote(id) {
-  const n = data.notes.find(x => x.id === id);
-  if (!n) return;
-  document.getElementById('note-modal-title').textContent = '編輯筆記';
-  document.getElementById('note-edit-id').value = id;
-  document.getElementById('note-title').value = n.title;
-  document.getElementById('note-text').value = n.text;
-  openModal('note-modal');
-}
-
-function deleteNote(id) {
-  showConfirm('確定要刪除這則筆記嗎？', () => {
-    data.notes = data.notes.filter(n => n.id !== id);
-    save(); render();
-    toast('已刪除');
-  });
-}
+function editNote(id) { const n = data.notes.find(x => x.id === id); if (!n) return; document.getElementById('note-modal-title').textContent = '編輯筆記'; document.getElementById('note-edit-id').value = id; document.getElementById('note-title').value = n.title; document.getElementById('note-text').value = n.text; openModal('note-modal'); }
+function deleteNote(id) { showConfirm('確定要刪除這則筆記嗎？', () => { data.notes = data.notes.filter(n => n.id !== id); save(); render(); toast('已刪除'); }); }
 
 // ─── Render ────────────────────────────────────
-function formatDate(dateStr) {
-  if (!dateStr) return '';
-  const d = new Date(dateStr + 'T00:00:00');
-  const weekdays = ['日', '一', '二', '三', '四', '五', '六'];
-  return `${d.getMonth() + 1}/${d.getDate()}（${weekdays[d.getDay()]}）`;
-}
-
+function formatDate(ds) { if (!ds) return ''; const d = new Date(ds + 'T00:00:00'); return `${d.getMonth()+1}/${d.getDate()}（${'日一二三四五六'[d.getDay()]}）`; }
 function formatYen(n) { return '¥' + (n || 0).toLocaleString(); }
-
 function makeMapLink(address) {
   if (!address) return '';
-  if (address.includes('google.com/maps') || address.includes('goo.gl') || address.includes('maps.app')) {
-    return address;
-  }
+  if (address.includes('google.com/maps') || address.includes('goo.gl') || address.includes('maps.app')) return address;
   return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(address);
 }
+function escHtml(s) { return s ? s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;') : ''; }
 
-function render() {
-  renderItinerary();
-  renderBudget();
-  renderNotes();
-}
+function render() { renderItinerary(); renderBudget(); renderNotes(); }
 
 function renderItinerary() {
   const el = document.getElementById('itinerary-view');
-  if (data.days.length === 0) {
-    el.innerHTML = `
-      <div class="empty">
-        <div class="empty-icon">🗾</div>
-        <div class="empty-text">還沒有行程<br>點右下角 ＋ 開始規劃第一天吧！</div>
-      </div>`;
-    return;
-  }
+  if (data.days.length === 0) { el.innerHTML = `<div class="empty"><div class="empty-icon">🗾</div><div class="empty-text">還沒有行程<br>點右下角 ＋ 開始規劃第一天吧！</div></div>`; return; }
 
   el.innerHTML = data.days.map((day, di) => {
     const dayNum = `Day ${di + 1}`;
-    const label = day.label ? ` — ${day.label}` : '';
+    const label = day.label ? ` — ${escHtml(day.label)}` : '';
     const collapsed = day.collapsed;
+    const mapImg = day.mapImage ? convertImageUrl(day.mapImage) : '';
+
+    const mapHtml = mapImg
+      ? `<div class="day-map-wrap">
+           <img src="${escHtml(mapImg)}" alt="當日地圖" onclick="openLightbox('${escHtml(mapImg)}')" onerror="this.parentElement.style.display='none'">
+           <div class="day-map-actions">
+             <button class="day-map-btn" onclick="event.stopPropagation();openDayMapModal('${day.id}')" title="更換地圖">✎</button>
+             <button class="day-map-btn" onclick="event.stopPropagation();removeDayMap('${day.id}')" title="移除地圖">✕</button>
+           </div>
+         </div>`
+      : `<div class="day-map-add" onclick="openDayMapModal('${day.id}')">🗺️ 新增當日路線地圖</div>`;
 
     const spotsHtml = day.spots.length === 0
       ? '<div style="padding:16px;text-align:center;color:var(--text-light);font-size:13px">還沒有景點，點 ＋ 新增</div>'
       : day.spots.map(s => {
         const timeStr = s.time ? (s.timeEnd ? `${s.time} — ${s.timeEnd}` : s.time) : '';
         const mapLink = makeMapLink(s.address);
+        const imgUrl = s.image ? convertImageUrl(s.image) : '';
         const tags = [];
-        if (s.transport) tags.push(`<span class="spot-tag tag-transport">${s.transport}</span>`);
+        if (s.transport) tags.push(`<span class="spot-tag tag-transport">${escHtml(s.transport)}</span>`);
         if (s.cost) tags.push(`<span class="spot-tag tag-cost">${formatYen(s.cost)}</span>`);
-        if (mapLink) tags.push(`<a href="${mapLink}" target="_blank" class="spot-tag tag-map" style="text-decoration:none">📍 地圖</a>`);
+        if (mapLink) tags.push(`<a href="${escHtml(mapLink)}" target="_blank" class="spot-tag tag-map">📍 地圖</a>`);
 
-        return `
-          <div class="spot">
-            ${timeStr ? `<div class="spot-time">🕐 ${timeStr}</div>` : ''}
-            <div class="spot-name">${s.name}</div>
-            ${tags.length ? `<div class="spot-info">${tags.join('')}</div>` : ''}
-            ${s.note ? `<div class="spot-note">${s.note}</div>` : ''}
-            <div class="spot-actions">
-              <button class="spot-btn" onclick="moveSpot('${day.id}','${s.id}',-1)" title="上移">↑</button>
-              <button class="spot-btn" onclick="moveSpot('${day.id}','${s.id}',1)" title="下移">↓</button>
-              <button class="spot-btn" onclick="editSpot('${day.id}','${s.id}')" title="編輯">✎</button>
-              <button class="spot-btn delete" onclick="deleteSpot('${day.id}','${s.id}')" title="刪除">✕</button>
-            </div>
-          </div>`;
+        return `<div class="spot">
+          ${timeStr ? `<div class="spot-time">🕐 ${escHtml(timeStr)}</div>` : ''}
+          <div class="spot-name">${escHtml(s.name)}</div>
+          ${tags.length ? `<div class="spot-info">${tags.join('')}</div>` : ''}
+          ${s.note ? `<div class="spot-note">${escHtml(s.note)}</div>` : ''}
+          ${imgUrl ? `<div class="spot-image-wrap"><img src="${escHtml(imgUrl)}" alt="${escHtml(s.name)}" onclick="openLightbox('${escHtml(imgUrl)}')" onerror="this.parentElement.style.display='none'"></div>` : ''}
+          <div class="spot-actions">
+            <button class="spot-btn" onclick="moveSpot('${day.id}','${s.id}',-1)" title="上移">↑</button>
+            <button class="spot-btn" onclick="moveSpot('${day.id}','${s.id}',1)" title="下移">↓</button>
+            <button class="spot-btn" onclick="editSpot('${day.id}','${s.id}')" title="編輯">✎</button>
+            <button class="spot-btn delete" onclick="deleteSpot('${day.id}','${s.id}')" title="刪除">✕</button>
+          </div>
+        </div>`;
       }).join('');
 
-    return `
-      <div class="day-card">
-        <div class="day-header ${collapsed ? 'collapsed' : ''}" onclick="toggleDay('${day.id}')">
-          <div>
-            <div class="day-title">${dayNum}${label}</div>
-            <div class="day-date">${formatDate(day.date)} · ${day.spots.length} 個景點</div>
-          </div>
-          <div style="display:flex;align-items:center;gap:6px">
-            <button class="spot-btn" onclick="event.stopPropagation();openDaySpot('${day.id}')" style="font-size:18px" title="新增景點">＋</button>
-            <button class="spot-btn delete" onclick="event.stopPropagation();deleteDay('${day.id}')" title="刪除這天">✕</button>
-            <span class="day-toggle">▼</span>
-          </div>
+    return `<div class="day-card">
+      <div class="day-header ${collapsed ? 'collapsed' : ''}" onclick="toggleDay('${day.id}')">
+        <div><div class="day-title">${dayNum}${label}</div><div class="day-date">${formatDate(day.date)} · ${day.spots.length} 個景點</div></div>
+        <div style="display:flex;align-items:center;gap:6px">
+          <button class="spot-btn" onclick="event.stopPropagation();openDaySpot('${day.id}')" style="font-size:18px" title="新增景點">＋</button>
+          <button class="spot-btn delete" onclick="event.stopPropagation();deleteDay('${day.id}')" title="刪除這天">✕</button>
+          <span class="day-toggle">▼</span>
         </div>
-        <div class="day-body ${collapsed ? 'collapsed' : ''}">${spotsHtml}</div>
-      </div>`;
-  }).join('') + `
-    <div style="text-align:center;margin:16px 0">
-      <button onclick="openModal('day-modal')" style="background:none;border:2px dashed var(--border);color:var(--text-light);padding:12px 24px;border-radius:12px;font-size:14px;cursor:pointer;font-family:inherit">＋ 新增旅行日</button>
+      </div>
+      <div class="day-body ${collapsed ? 'collapsed' : ''}">${mapHtml}${spotsHtml}</div>
     </div>`;
-}
-
-function openDaySpot(dayId) {
-  document.getElementById('spot-modal-title').textContent = '新增景點';
-  document.getElementById('spot-edit-id').value = '';
-  populateDaySelect();
-  document.getElementById('spot-day').value = dayId;
-  document.getElementById('spot-time').value = '';
-  document.getElementById('spot-time-end').value = '';
-  document.getElementById('spot-name').value = '';
-  document.getElementById('spot-address').value = '';
-  document.getElementById('spot-transport').value = '';
-  document.getElementById('spot-cost').value = '';
-  document.getElementById('spot-note').value = '';
-  openModal('spot-modal');
+  }).join('') + `<div style="text-align:center;margin:16px 0"><button onclick="openModal('day-modal')" style="background:none;border:2px dashed var(--border);color:var(--text-light);padding:12px 24px;border-radius:12px;font-size:14px;cursor:pointer;font-family:inherit">＋ 新增旅行日</button></div>`;
 }
 
 function renderBudget() {
   const el = document.getElementById('budget-view');
   const total = data.expenses.reduce((s, e) => s + (e.amount || 0), 0);
-
-  const cats = {};
-  data.expenses.forEach(e => {
-    if (!cats[e.cat]) cats[e.cat] = 0;
-    cats[e.cat] += e.amount || 0;
-  });
-
-  const catHtml = Object.entries(cats).map(([cat, amt]) =>
-    `<div class="budget-row"><span>${cat}</span><span>${formatYen(amt)}</span></div>`
-  ).join('');
-
-  const expensesHtml = data.expenses.length === 0
+  const cats = {}; data.expenses.forEach(e => { if (!cats[e.cat]) cats[e.cat] = 0; cats[e.cat] += e.amount || 0; });
+  const catHtml = Object.entries(cats).map(([cat, amt]) => `<div class="budget-row"><span>${cat}</span><span>${formatYen(amt)}</span></div>`).join('');
+  const expHtml = data.expenses.length === 0
     ? `<div class="empty"><div class="empty-icon">💰</div><div class="empty-text">還沒有花費記錄<br>點右下角 ＋ 開始記帳</div></div>`
-    : data.expenses.map(e => `
-      <div class="expense-item">
-        <div>
-          <div class="expense-name">${e.name}</div>
-          <div class="expense-cat">${e.cat}${e.date ? ' · ' + formatDate(e.date) : ''}${e.note ? ' · ' + e.note : ''}</div>
-        </div>
-        <div style="display:flex;align-items:center">
-          <div class="expense-amount">${formatYen(e.amount)}</div>
-          <div class="expense-actions">
-            <button class="spot-btn" onclick="editExpense('${e.id}')" title="編輯">✎</button>
-            <button class="spot-btn delete" onclick="deleteExpense('${e.id}')" title="刪除">✕</button>
-          </div>
-        </div>
-      </div>`).join('');
-
-  el.innerHTML = `
-    <div class="budget-summary">
-      <div class="budget-label">目前總花費</div>
-      <div class="budget-total">${formatYen(total)}</div>
-      ${catHtml}
-    </div>
-    ${expensesHtml}`;
+    : data.expenses.map(e => `<div class="expense-item"><div><div class="expense-name">${escHtml(e.name)}</div><div class="expense-cat">${escHtml(e.cat)}${e.date ? ' · ' + formatDate(e.date) : ''}${e.note ? ' · ' + escHtml(e.note) : ''}</div></div><div style="display:flex;align-items:center"><div class="expense-amount">${formatYen(e.amount)}</div><div class="expense-actions"><button class="spot-btn" onclick="editExpense('${e.id}')" title="編輯">✎</button><button class="spot-btn delete" onclick="deleteExpense('${e.id}')" title="刪除">✕</button></div></div></div>`).join('');
+  el.innerHTML = `<div class="budget-summary"><div class="budget-label">目前總花費</div><div class="budget-total">${formatYen(total)}</div>${catHtml}</div>${expHtml}`;
 }
 
 function renderNotes() {
   const el = document.getElementById('notes-view');
-  if (data.notes.length === 0) {
-    el.innerHTML = `<div class="empty"><div class="empty-icon">📝</div><div class="empty-text">還沒有筆記<br>記下住宿資訊、必買清單、注意事項...</div></div>`;
-    return;
-  }
-  el.innerHTML = data.notes.map(n => `
-    <div class="note-card">
-      <div style="display:flex;justify-content:space-between;align-items:start">
-        <div class="note-title">${n.title || '無標題'}</div>
-        <div style="display:flex;gap:4px">
-          <button class="spot-btn" onclick="editNote('${n.id}')" title="編輯">✎</button>
-          <button class="spot-btn delete" onclick="deleteNote('${n.id}')" title="刪除">✕</button>
-        </div>
-      </div>
-      ${n.text ? `<div class="note-text">${n.text}</div>` : ''}
-      <div class="note-meta">${new Date(n.time).toLocaleString('zh-TW')}</div>
-    </div>`).join('');
+  if (data.notes.length === 0) { el.innerHTML = `<div class="empty"><div class="empty-icon">📝</div><div class="empty-text">還沒有筆記<br>記下住宿資訊、必買清單、注意事項...</div></div>`; return; }
+  el.innerHTML = data.notes.map(n => `<div class="note-card"><div style="display:flex;justify-content:space-between;align-items:start"><div class="note-title">${escHtml(n.title || '無標題')}</div><div style="display:flex;gap:4px"><button class="spot-btn" onclick="editNote('${n.id}')" title="編輯">✎</button><button class="spot-btn delete" onclick="deleteNote('${n.id}')" title="刪除">✕</button></div></div>${n.text ? `<div class="note-text">${escHtml(n.text)}</div>` : ''}<div class="note-meta">${new Date(n.time).toLocaleString('zh-TW')}</div></div>`).join('');
 }
 
 // ─── Import / Export ───────────────────────────
 function exportData() {
   const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
   a.download = `japan-trip-${new Date().toISOString().slice(0, 10)}.json`;
-  a.click();
-  URL.revokeObjectURL(url);
-  toast('已匯出備份 ✓');
+  a.click(); URL.revokeObjectURL(a.href); toast('已匯出備份 ✓');
 }
-
 function importData(event) {
-  const file = event.target.files[0];
-  if (!file) return;
+  const file = event.target.files[0]; if (!file) return;
   const reader = new FileReader();
   reader.onload = (e) => {
-    try {
-      const imported = JSON.parse(e.target.result);
-      if (imported.days) {
-        data = imported;
-        save();
-        render();
-        toast('已匯入資料 ✓');
-      } else {
-        toast('檔案格式不正確');
-      }
-    } catch(err) {
-      toast('匯入失敗，請檢查檔案');
-    }
+    try { const imp = JSON.parse(e.target.result); if (imp.days) { data = imp; save(); render(); toast('已匯入資料 ✓'); } else toast('檔案格式不正確'); }
+    catch(err) { toast('匯入失敗，請檢查檔案'); }
   };
-  reader.readAsText(file);
-  event.target.value = '';
+  reader.readAsText(file); event.target.value = '';
 }
 
 // ─── Click outside modal to close ──────────────
-document.querySelectorAll('.modal-overlay').forEach(overlay => {
-  overlay.addEventListener('click', (e) => {
-    if (e.target === overlay) overlay.classList.remove('active');
-  });
-});
+document.querySelectorAll('.modal-overlay').forEach(o => o.addEventListener('click', e => { if (e.target === o) o.classList.remove('active'); }));
 
 // ─── Theme ─────────────────────────────────────
-function setTheme(name) {
-  document.documentElement.setAttribute('data-theme', name);
-  localStorage.setItem('japan_trip_theme', name);
-  // Update active state in picker
-  document.querySelectorAll('.theme-option').forEach(el => {
-    el.classList.toggle('active', el.dataset.theme === name);
-  });
-  toast('已切換主題 ✓');
-}
-
+function setTheme(name) { document.documentElement.setAttribute('data-theme', name); localStorage.setItem('japan_trip_theme', name); document.querySelectorAll('.theme-option').forEach(el => el.classList.toggle('active', el.dataset.theme === name)); toast('已切換主題 ✓'); }
 function loadTheme() {
   const saved = localStorage.getItem('japan_trip_theme') || 'default';
   document.documentElement.setAttribute('data-theme', saved);
-  document.querySelectorAll('.theme-option').forEach(el => {
-    el.classList.toggle('active', el.dataset.theme === saved);
-  });
-
-  // Load saved background image
+  document.querySelectorAll('.theme-option').forEach(el => el.classList.toggle('active', el.dataset.theme === saved));
   const bgUrl = localStorage.getItem('japan_trip_bg');
-  if (bgUrl) {
-    document.body.style.setProperty('--bg-image', `url(${bgUrl})`);
-    document.body.classList.add('has-bg-image');
-    const input = document.getElementById('bg-url-input');
-    if (input) input.value = bgUrl;
-  }
+  if (bgUrl) { document.body.style.setProperty('--bg-image', `url(${bgUrl})`); document.body.classList.add('has-bg-image'); const input = document.getElementById('bg-url-input'); if (input) input.value = bgUrl; }
 }
-
-function setBgImage() {
-  const url = document.getElementById('bg-url-input').value.trim();
-  if (!url) { toast('請輸入圖片網址'); return; }
-  document.body.style.setProperty('--bg-image', `url(${url})`);
-  document.body.classList.add('has-bg-image');
-  localStorage.setItem('japan_trip_bg', url);
-  toast('已套用背景圖 ✓');
-}
-
-function removeBgImage() {
-  document.body.style.removeProperty('--bg-image');
-  document.body.classList.remove('has-bg-image');
-  localStorage.removeItem('japan_trip_bg');
-  document.getElementById('bg-url-input').value = '';
-  toast('已清除背景圖');
-}
+function setBgImage() { const url = document.getElementById('bg-url-input').value.trim(); if (!url) { toast('請輸入圖片網址'); return; } document.body.style.setProperty('--bg-image', `url(${url})`); document.body.classList.add('has-bg-image'); localStorage.setItem('japan_trip_bg', url); toast('已套用背景圖 ✓'); }
+function removeBgImage() { document.body.style.removeProperty('--bg-image'); document.body.classList.remove('has-bg-image'); localStorage.removeItem('japan_trip_bg'); document.getElementById('bg-url-input').value = ''; toast('已清除背景圖'); }
 
 // ─── Init ──────────────────────────────────────
-loadTheme();
-load();
-render();
-
-// Auto-sync from cloud on first load if configured
-if (SCRIPT_URL) {
-  syncFromCloud();
-}
+loadTheme(); load(); render();
+if (SCRIPT_URL) syncFromCloud();
 </script>
 </body>
 </html>
