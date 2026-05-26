@@ -411,12 +411,8 @@ async function syncFromCloud() {
   isSyncing = true; setSyncStatus('⏳ 下載中...');
   document.getElementById('sync-btn').textContent = '⏳ 同步中...';
   try {
-    // Use POST with action field instead of GET to avoid URL length issues
-    const res = await fetch(SCRIPT_URL, {
-      method: 'POST',
-      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify({ action: 'read' })
-    });
+    const url = SCRIPT_URL + '?method=GET';
+    const res = await fetch(url);
     const result = await res.json();
     if (result.success && result.data && result.data.days) {
       data = result.data;
@@ -432,18 +428,8 @@ async function syncFromCloud() {
       toast('同步失敗');
     }
   } catch(err) {
-    // Fallback: try GET method
-    try {
-      const res = await fetch(SCRIPT_URL + '?method=GET');
-      const result = await res.json();
-      if (result.success && result.data && result.data.days) {
-        data = result.data;
-        localStorage.setItem(LS_KEY, JSON.stringify(data));
-        render();
-        setSyncStatus('✅ 已同步 ' + new Date().toLocaleTimeString('zh-TW'));
-        toast('已從雲端同步 ✓');
-      } else { setSyncStatus('❌ 同步失敗'); toast('同步失敗'); }
-    } catch(e2) { setSyncStatus('❌ 無法連線'); toast('無法連線到雲端'); }
+    setSyncStatus('❌ 無法連線');
+    toast('無法連線到雲端');
   }
   document.getElementById('sync-btn').textContent = '☁️ 同步';
   isSyncing = false;
