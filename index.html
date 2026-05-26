@@ -350,7 +350,7 @@ body > *:not(.toast):not(.confirm-overlay):not(.modal-overlay) { position: relat
 <div class="toast" id="toast"></div>
 
 <script>
-const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwimak20T2mY6SfrzxeFpsA6LaZW0akxR_AqajSa4jVd0zaFnsOsI7l7Yh_24QR33q2MQ/exec';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyxIsGr0GaSZU3gsYtITGq2K1AuwKzuXDC2_Vj4fmBZY0x90j_fblvfo-zXJPw4nrHpwg/exec';
 
 let data = { days: [], expenses: [], notes: [], budget: 0 };
 const LS_KEY = 'japan_trip_data';
@@ -411,7 +411,7 @@ async function syncFromCloud() {
   isSyncing = true; setSyncStatus('⏳ 下載中...');
   document.getElementById('sync-btn').textContent = '⏳ 同步中...';
   try {
-    const url = SCRIPT_URL + '?method=GET';
+    const url = SCRIPT_URL;
     const res = await fetch(url);
     const result = await res.json();
     if (result.success && result.data && result.data.days) {
